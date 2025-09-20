@@ -36,6 +36,7 @@ Next, create the following **for all sprites variables**:
 These all represent crucial things that ARC wants to the engine to know about.
 
 And finally create these **for all sprites lists**:
+
 ```_dci```
 
 ## Integration
