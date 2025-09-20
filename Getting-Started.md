@@ -1,4 +1,3 @@
-# Getting Started
 ARC works by sending broadcasts to tell engines to move, who then read the state, think, and report back a move. Of course, ARC does a lot of heavy lifting for state handling and delievery along with various UI tools, so this eases the load on the engine itself.
 
 ## Basic Setup
