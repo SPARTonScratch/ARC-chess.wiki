@@ -35,5 +35,14 @@ Next, create the following **for all sprites variables**:
 
 These all represent crucial things that ARC wants to the engine to know about.
 
+And finally create these **for all sprites lists**:
+```_dci```
+
 ## Integration
-Now that we've created all of the basic setup stuff, let's actually integrate this!
+Now that we've created all of the basic setup stuff, let's actually integrate this! To better explain this, let's walk through what the engine should do when ```$[engine_name]``` is broadcasted.
+
+1. ```$[engine_name]``` (or other versions of this) gets broadcasted
+2. Engine sets it's own internal board state with ```_dci fen```
+3. Engine sets it's "side to move" (or stm for short) to the current stm that ```_dci fen``` is
+4. Engine notes how much time it has to think in seconds (the default is to use the ```dci [white or black] time``` and ```dci [white or black] time inc```, unless if both engines ```dci [white or black] time``` is exactly 0, where it should then rely on ```_dci think time```)
+5. Engine thinks
